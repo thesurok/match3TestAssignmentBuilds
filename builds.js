@@ -22,4 +22,11 @@ window.BUILDS = [
       "Zombie epidemic is spreading through the kingdom like a plague. Equip your soldiers so they can defend against it",
     cover: "builds/zombies-attack/cover.jpg",
   },
+  {
+    slug: "ferris-wheel-mishap",
+    name: "Ferris Wheel Mishap",
+    description:
+      "King Robert is having fun at the amusement park, but Ferris Wheel breaks down. Can you save him?",
+    cover: "builds/ferris-wheel-mishap/cover.jpg",
+  },
 ];
