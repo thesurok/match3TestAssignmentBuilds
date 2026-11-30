@@ -29,4 +29,11 @@ window.BUILDS = [
       "King Robert is having fun at the amusement park, but Ferris Wheel breaks down. Can you save him?",
     cover: "builds/ferris-wheel-mishap/cover.jpg",
   },
+  {
+    slug: "the-dark-wanderer",
+    name: "The Dark Wanderer",
+    description:
+      "The Dark Wanderer has walked the earth and brought devastation on his path. King Robert has taken up the sword to cleanse his kingdom.",
+    cover: "builds/the-dark-wanderer/cover.jpg",
+  },
 ];
